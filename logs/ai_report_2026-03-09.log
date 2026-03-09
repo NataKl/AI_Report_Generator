@@ -1,0 +1,367 @@
+2026-03-09 22:36:10 | INFO     | ai_report:setup_logger:80 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:36:10 | INFO     | ai_processor:setup_logger:80 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:36:11 | INFO     | pdf_generator:setup_logger:80 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:36:11 | INFO     | main:setup_logger:80 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:36:11 | INFO     | main:main:126 | ============================================================
+2026-03-09 22:36:11 | INFO     | main:main:127 | AI Client Report Generator started
+2026-03-09 22:36:11 | INFO     | main:main:128 | ============================================================
+2026-03-09 22:36:11 | INFO     | main:main:154 | User selected option: 3
+2026-03-09 22:36:11 | INFO     | main:main:172 | Using test example dialog
+2026-03-09 22:36:11 | INFO     | main:generate_report:86 | ============================================================
+2026-03-09 22:36:11 | INFO     | main:generate_report:87 | Starting report generation process
+2026-03-09 22:36:11 | INFO     | main:generate_report:88 | ============================================================
+2026-03-09 22:36:11 | INFO     | main:generate_report:93 | Step 1: Processing dialog with AI
+2026-03-09 22:36:11 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 22:36:12 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 22:36:13 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 22:36:13 | INFO     | ai_processor:process_dialog:303 | Starting dialog processing with provider: openai
+2026-03-09 22:36:13 | INFO     | ai_processor:process_dialog_with_openai:203 | Processing dialog with OpenAI
+2026-03-09 22:36:21 | INFO     | ai_processor:process_dialog_with_openai:227 | Received response from OpenAI API
+2026-03-09 22:36:21 | INFO     | ai_processor:process_dialog_with_openai:232 | Dialog processed successfully with OpenAI
+2026-03-09 22:36:21 | INFO     | main:generate_report:97 | AI analysis completed successfully
+2026-03-09 22:36:21 | INFO     | main:generate_report:107 | Step 2: Generating PDF report
+2026-03-09 22:36:21 | INFO     | pdf_generator:__init__:29 | Initializing PDF Generator
+2026-03-09 22:36:21 | INFO     | pdf_generator:__init__:46 | PDF Generator initialized successfully
+2026-03-09 22:36:21 | INFO     | pdf_generator:generate_report:144 | Starting PDF report generation
+2026-03-09 22:36:21 | INFO     | pdf_generator:render_template:59 | Rendering template: report_template.html
+2026-03-09 22:36:21 | INFO     | pdf_generator:render_template:72 | Template rendered successfully. HTML length: 7051 characters
+2026-03-09 22:36:21 | INFO     | pdf_generator:html_to_pdf:92 | Converting HTML to PDF: reports\report_2026-03-09_22-36-21.pdf
+2026-03-09 22:36:22 | INFO     | pdf_generator:html_to_pdf:102 | PDF generated successfully: reports\report_2026-03-09_22-36-21.pdf
+2026-03-09 22:36:22 | INFO     | pdf_generator:generate_report:167 | PDF report generated successfully: reports\report_2026-03-09_22-36-21.pdf
+2026-03-09 22:36:22 | INFO     | main:generate_report:114 | Report generation completed successfully: reports\report_2026-03-09_22-36-21.pdf
+2026-03-09 22:36:22 | INFO     | main:main:205 | ============================================================
+2026-03-09 22:36:22 | INFO     | main:main:206 | Report generation completed successfully
+2026-03-09 22:36:22 | INFO     | main:main:207 | ============================================================
+2026-03-09 22:36:45 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:36:45 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:36:45 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:36:45 | INFO     | main:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:36:45 | INFO     | main:main:126 | ============================================================
+2026-03-09 22:36:45 | INFO     | main:main:127 | AI Client Report Generator started
+2026-03-09 22:36:45 | INFO     | main:main:128 | ============================================================
+2026-03-09 22:36:45 | INFO     | main:main:154 | User selected option: 3
+2026-03-09 22:36:45 | INFO     | main:main:172 | Using test example dialog
+2026-03-09 22:36:45 | INFO     | main:generate_report:86 | ============================================================
+2026-03-09 22:36:45 | INFO     | main:generate_report:87 | Starting report generation process
+2026-03-09 22:36:45 | INFO     | main:generate_report:88 | ============================================================
+2026-03-09 22:36:45 | INFO     | main:generate_report:93 | Step 1: Processing dialog with AI
+2026-03-09 22:36:45 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 22:36:46 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 22:36:47 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 22:36:47 | INFO     | ai_processor:process_dialog:303 | Starting dialog processing with provider: openai
+2026-03-09 22:36:47 | INFO     | ai_processor:process_dialog_with_openai:203 | Processing dialog with OpenAI
+2026-03-09 22:36:55 | INFO     | ai_processor:process_dialog_with_openai:227 | Received response from OpenAI API
+2026-03-09 22:36:55 | INFO     | ai_processor:process_dialog_with_openai:232 | Dialog processed successfully with OpenAI
+2026-03-09 22:36:55 | INFO     | main:generate_report:97 | AI analysis completed successfully
+2026-03-09 22:36:55 | INFO     | main:generate_report:107 | Step 2: Generating PDF report
+2026-03-09 22:36:55 | INFO     | pdf_generator:__init__:29 | Initializing PDF Generator
+2026-03-09 22:36:55 | INFO     | pdf_generator:__init__:46 | PDF Generator initialized successfully
+2026-03-09 22:36:55 | INFO     | pdf_generator:generate_report:144 | Starting PDF report generation
+2026-03-09 22:36:55 | INFO     | pdf_generator:render_template:59 | Rendering template: report_template.html
+2026-03-09 22:36:55 | INFO     | pdf_generator:render_template:72 | Template rendered successfully. HTML length: 7088 characters
+2026-03-09 22:36:55 | INFO     | pdf_generator:html_to_pdf:92 | Converting HTML to PDF: reports\report_2026-03-09_22-36-55.pdf
+2026-03-09 22:36:56 | INFO     | pdf_generator:html_to_pdf:102 | PDF generated successfully: reports\report_2026-03-09_22-36-55.pdf
+2026-03-09 22:36:56 | INFO     | pdf_generator:generate_report:167 | PDF report generated successfully: reports\report_2026-03-09_22-36-55.pdf
+2026-03-09 22:36:56 | INFO     | main:generate_report:114 | Report generation completed successfully: reports\report_2026-03-09_22-36-55.pdf
+2026-03-09 22:36:56 | INFO     | main:main:205 | ============================================================
+2026-03-09 22:36:56 | INFO     | main:main:206 | Report generation completed successfully
+2026-03-09 22:36:56 | INFO     | main:main:207 | ============================================================
+2026-03-09 22:43:13 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:43:13 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:43:14 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:43:14 | INFO     | main:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:43:14 | INFO     | main:main:126 | ============================================================
+2026-03-09 22:43:14 | INFO     | main:main:127 | AI Client Report Generator started
+2026-03-09 22:43:14 | INFO     | main:main:128 | ============================================================
+2026-03-09 22:43:14 | INFO     | main:main:154 | User selected option: 3
+2026-03-09 22:43:14 | INFO     | main:main:172 | Using test example dialog
+2026-03-09 22:43:14 | INFO     | main:generate_report:86 | ============================================================
+2026-03-09 22:43:14 | INFO     | main:generate_report:87 | Starting report generation process
+2026-03-09 22:43:14 | INFO     | main:generate_report:88 | ============================================================
+2026-03-09 22:43:14 | INFO     | main:generate_report:93 | Step 1: Processing dialog with AI
+2026-03-09 22:43:14 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 22:43:15 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 22:43:16 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 22:43:16 | INFO     | ai_processor:process_dialog:303 | Starting dialog processing with provider: openai
+2026-03-09 22:43:16 | INFO     | ai_processor:process_dialog_with_openai:203 | Processing dialog with OpenAI
+2026-03-09 22:43:22 | INFO     | ai_processor:process_dialog_with_openai:227 | Received response from OpenAI API
+2026-03-09 22:43:22 | INFO     | ai_processor:process_dialog_with_openai:232 | Dialog processed successfully with OpenAI
+2026-03-09 22:43:22 | INFO     | main:generate_report:97 | AI analysis completed successfully
+2026-03-09 22:43:22 | INFO     | main:generate_report:107 | Step 2: Generating PDF report
+2026-03-09 22:43:22 | INFO     | pdf_generator:__init__:29 | Initializing PDF Generator
+2026-03-09 22:43:22 | INFO     | pdf_generator:__init__:46 | PDF Generator initialized successfully
+2026-03-09 22:43:22 | INFO     | pdf_generator:generate_report:144 | Starting PDF report generation
+2026-03-09 22:43:22 | INFO     | pdf_generator:render_template:59 | Rendering template: report_template.html
+2026-03-09 22:43:22 | INFO     | pdf_generator:render_template:72 | Template rendered successfully. HTML length: 7052 characters
+2026-03-09 22:43:22 | INFO     | pdf_generator:html_to_pdf:92 | Converting HTML to PDF: reports\report_2026-03-09_22-43-22.pdf
+2026-03-09 22:43:23 | INFO     | pdf_generator:html_to_pdf:102 | PDF generated successfully: reports\report_2026-03-09_22-43-22.pdf
+2026-03-09 22:43:23 | INFO     | pdf_generator:generate_report:167 | PDF report generated successfully: reports\report_2026-03-09_22-43-22.pdf
+2026-03-09 22:43:23 | INFO     | main:generate_report:114 | Report generation completed successfully: reports\report_2026-03-09_22-43-22.pdf
+2026-03-09 22:43:23 | INFO     | main:main:205 | ============================================================
+2026-03-09 22:43:23 | INFO     | main:main:206 | Report generation completed successfully
+2026-03-09 22:43:23 | INFO     | main:main:207 | ============================================================
+2026-03-09 22:54:51 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:54:51 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:54:51 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:54:51 | INFO     | main:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:54:51 | INFO     | main:main:126 | ============================================================
+2026-03-09 22:54:51 | INFO     | main:main:127 | AI Client Report Generator started
+2026-03-09 22:54:51 | INFO     | main:main:128 | ============================================================
+2026-03-09 22:54:58 | INFO     | main:main:154 | User selected option: 1
+2026-03-09 22:55:36 | INFO     | main:main:161 | User provided file path: C:\ZeroCode\Projects\AI_Report\example_dialog2.txt
+2026-03-09 22:55:36 | INFO     | main:read_dialog_from_file:34 | Reading dialog from file: C:\ZeroCode\Projects\AI_Report\example_dialog2.txt
+2026-03-09 22:55:36 | INFO     | main:read_dialog_from_file:40 | File read successfully. Length: 500 characters
+2026-03-09 22:55:36 | INFO     | main:generate_report:86 | ============================================================
+2026-03-09 22:55:36 | INFO     | main:generate_report:87 | Starting report generation process
+2026-03-09 22:55:36 | INFO     | main:generate_report:88 | ============================================================
+2026-03-09 22:55:36 | INFO     | main:generate_report:93 | Step 1: Processing dialog with AI
+2026-03-09 22:55:36 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 22:55:37 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 22:55:38 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 22:55:38 | INFO     | ai_processor:process_dialog:303 | Starting dialog processing with provider: openai
+2026-03-09 22:55:38 | INFO     | ai_processor:process_dialog_with_openai:203 | Processing dialog with OpenAI
+2026-03-09 22:55:51 | INFO     | ai_processor:process_dialog_with_openai:227 | Received response from OpenAI API
+2026-03-09 22:55:51 | INFO     | ai_processor:process_dialog_with_openai:232 | Dialog processed successfully with OpenAI
+2026-03-09 22:55:51 | INFO     | main:generate_report:97 | AI analysis completed successfully
+2026-03-09 22:55:51 | INFO     | main:generate_report:107 | Step 2: Generating PDF report
+2026-03-09 22:55:51 | INFO     | pdf_generator:__init__:29 | Initializing PDF Generator
+2026-03-09 22:55:51 | INFO     | pdf_generator:__init__:46 | PDF Generator initialized successfully
+2026-03-09 22:55:51 | INFO     | pdf_generator:generate_report:144 | Starting PDF report generation
+2026-03-09 22:55:51 | INFO     | pdf_generator:render_template:59 | Rendering template: report_template.html
+2026-03-09 22:55:51 | INFO     | pdf_generator:render_template:72 | Template rendered successfully. HTML length: 7100 characters
+2026-03-09 22:55:51 | INFO     | pdf_generator:html_to_pdf:92 | Converting HTML to PDF: reports\report_2026-03-09_22-55-51.pdf
+2026-03-09 22:55:52 | INFO     | pdf_generator:html_to_pdf:102 | PDF generated successfully: reports\report_2026-03-09_22-55-51.pdf
+2026-03-09 22:55:52 | INFO     | pdf_generator:generate_report:167 | PDF report generated successfully: reports\report_2026-03-09_22-55-51.pdf
+2026-03-09 22:55:52 | INFO     | main:generate_report:114 | Report generation completed successfully: reports\report_2026-03-09_22-55-51.pdf
+2026-03-09 22:55:52 | INFO     | main:main:205 | ============================================================
+2026-03-09 22:55:52 | INFO     | main:main:206 | Report generation completed successfully
+2026-03-09 22:55:52 | INFO     | main:main:207 | ============================================================
+2026-03-09 22:59:23 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:59:23 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:59:24 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:59:24 | INFO     | main:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 22:59:24 | INFO     | main:main:126 | ============================================================
+2026-03-09 22:59:24 | INFO     | main:main:127 | AI Client Report Generator started
+2026-03-09 22:59:24 | INFO     | main:main:128 | ============================================================
+2026-03-09 22:59:25 | INFO     | main:main:154 | User selected option: 1
+2026-03-09 22:59:29 | INFO     | main:main:161 | User provided file path: C:\ZeroCode\Projects\AI_Report\example_dialog2.txt
+2026-03-09 22:59:29 | INFO     | main:read_dialog_from_file:34 | Reading dialog from file: C:\ZeroCode\Projects\AI_Report\example_dialog2.txt
+2026-03-09 22:59:29 | INFO     | main:read_dialog_from_file:40 | File read successfully. Length: 616 characters
+2026-03-09 22:59:29 | INFO     | main:generate_report:86 | ============================================================
+2026-03-09 22:59:29 | INFO     | main:generate_report:87 | Starting report generation process
+2026-03-09 22:59:29 | INFO     | main:generate_report:88 | ============================================================
+2026-03-09 22:59:29 | INFO     | main:generate_report:93 | Step 1: Processing dialog with AI
+2026-03-09 22:59:29 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 22:59:30 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 22:59:31 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 22:59:31 | INFO     | ai_processor:process_dialog:303 | Starting dialog processing with provider: openai
+2026-03-09 22:59:31 | INFO     | ai_processor:process_dialog_with_openai:203 | Processing dialog with OpenAI
+2026-03-09 22:59:47 | INFO     | ai_processor:process_dialog_with_openai:227 | Received response from OpenAI API
+2026-03-09 22:59:47 | INFO     | ai_processor:process_dialog_with_openai:232 | Dialog processed successfully with OpenAI
+2026-03-09 22:59:47 | INFO     | main:generate_report:97 | AI analysis completed successfully
+2026-03-09 22:59:47 | INFO     | main:generate_report:107 | Step 2: Generating PDF report
+2026-03-09 22:59:47 | INFO     | pdf_generator:__init__:29 | Initializing PDF Generator
+2026-03-09 22:59:47 | INFO     | pdf_generator:__init__:46 | PDF Generator initialized successfully
+2026-03-09 22:59:47 | INFO     | pdf_generator:generate_report:144 | Starting PDF report generation
+2026-03-09 22:59:47 | INFO     | pdf_generator:render_template:59 | Rendering template: report_template.html
+2026-03-09 22:59:47 | INFO     | pdf_generator:render_template:72 | Template rendered successfully. HTML length: 7104 characters
+2026-03-09 22:59:47 | INFO     | pdf_generator:html_to_pdf:92 | Converting HTML to PDF: reports\report_2026-03-09_22-59-47.pdf
+2026-03-09 22:59:47 | INFO     | pdf_generator:html_to_pdf:102 | PDF generated successfully: reports\report_2026-03-09_22-59-47.pdf
+2026-03-09 22:59:47 | INFO     | pdf_generator:generate_report:167 | PDF report generated successfully: reports\report_2026-03-09_22-59-47.pdf
+2026-03-09 22:59:47 | INFO     | main:generate_report:114 | Report generation completed successfully: reports\report_2026-03-09_22-59-47.pdf
+2026-03-09 22:59:47 | INFO     | main:main:205 | ============================================================
+2026-03-09 22:59:47 | INFO     | main:main:206 | Report generation completed successfully
+2026-03-09 22:59:47 | INFO     | main:main:207 | ============================================================
+2026-03-09 23:09:41 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:09:41 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:09:42 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:09:42 | INFO     | main:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:09:42 | INFO     | main:main:126 | ============================================================
+2026-03-09 23:09:42 | INFO     | main:main:127 | AI Client Report Generator started
+2026-03-09 23:09:42 | INFO     | main:main:128 | ============================================================
+2026-03-09 23:09:42 | ERROR    | main:main:215 | Fatal error: EOF when reading a line
+Traceback (most recent call last):
+  File "C:\ZeroCode\Projects\AI_Report\main.py", line 153, in main
+    choice = input("\nВаш выбор (1/2/3): ").strip()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError: EOF when reading a line
+2026-03-09 23:10:04 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:10:04 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:10:04 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:10:21 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:10:21 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:10:22 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:10:22 | INFO     | test:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:10:22 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 23:10:23 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 23:10:24 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 23:10:24 | INFO     | test:test_new_fields:49 | AI Processor initialized for testing
+2026-03-09 23:10:24 | INFO     | ai_processor:process_dialog:323 | Starting dialog processing with provider: openai
+2026-03-09 23:10:24 | INFO     | ai_processor:process_dialog_with_openai:223 | Processing dialog with OpenAI
+2026-03-09 23:10:54 | INFO     | ai_processor:process_dialog_with_openai:247 | Received response from OpenAI API
+2026-03-09 23:10:54 | INFO     | ai_processor:process_dialog_with_openai:252 | Dialog processed successfully with OpenAI
+2026-03-09 23:10:54 | INFO     | pdf_generator:__init__:29 | Initializing PDF Generator
+2026-03-09 23:10:54 | INFO     | pdf_generator:__init__:46 | PDF Generator initialized successfully
+2026-03-09 23:10:54 | INFO     | pdf_generator:generate_report:144 | Starting PDF report generation
+2026-03-09 23:10:54 | INFO     | pdf_generator:render_template:59 | Rendering template: report_template.html
+2026-03-09 23:10:54 | INFO     | pdf_generator:render_template:72 | Template rendered successfully. HTML length: 10598 characters
+2026-03-09 23:10:54 | INFO     | pdf_generator:html_to_pdf:92 | Converting HTML to PDF: reports\report_2026-03-09_23-10-54.pdf
+2026-03-09 23:10:55 | INFO     | pdf_generator:html_to_pdf:102 | PDF generated successfully: reports\report_2026-03-09_23-10-54.pdf
+2026-03-09 23:10:55 | INFO     | pdf_generator:generate_report:167 | PDF report generated successfully: reports\report_2026-03-09_23-10-54.pdf
+2026-03-09 23:15:02 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:15:02 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:15:03 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:15:03 | INFO     | main:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:15:03 | INFO     | main:main:126 | ============================================================
+2026-03-09 23:15:03 | INFO     | main:main:127 | AI Client Report Generator started
+2026-03-09 23:15:03 | INFO     | main:main:128 | ============================================================
+2026-03-09 23:15:06 | INFO     | main:main:154 | User selected option: 1
+2026-03-09 23:15:34 | INFO     | main:main:161 | User provided file path: C:\ZeroCode\Projects\AI_Report\example_dialog2.txt
+2026-03-09 23:15:34 | INFO     | main:read_dialog_from_file:34 | Reading dialog from file: C:\ZeroCode\Projects\AI_Report\example_dialog2.txt
+2026-03-09 23:15:34 | INFO     | main:read_dialog_from_file:40 | File read successfully. Length: 616 characters
+2026-03-09 23:15:34 | INFO     | main:generate_report:86 | ============================================================
+2026-03-09 23:15:34 | INFO     | main:generate_report:87 | Starting report generation process
+2026-03-09 23:15:34 | INFO     | main:generate_report:88 | ============================================================
+2026-03-09 23:15:34 | INFO     | main:generate_report:93 | Step 1: Processing dialog with AI
+2026-03-09 23:15:34 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 23:15:35 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 23:15:35 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 23:15:35 | INFO     | ai_processor:process_dialog:323 | Starting dialog processing with provider: openai
+2026-03-09 23:15:35 | INFO     | ai_processor:process_dialog_with_openai:223 | Processing dialog with OpenAI
+2026-03-09 23:15:46 | INFO     | ai_processor:process_dialog_with_openai:247 | Received response from OpenAI API
+2026-03-09 23:15:46 | INFO     | ai_processor:process_dialog_with_openai:252 | Dialog processed successfully with OpenAI
+2026-03-09 23:15:46 | INFO     | main:generate_report:97 | AI analysis completed successfully
+2026-03-09 23:15:46 | INFO     | main:generate_report:107 | Step 2: Generating PDF report
+2026-03-09 23:15:46 | INFO     | pdf_generator:__init__:29 | Initializing PDF Generator
+2026-03-09 23:15:46 | INFO     | pdf_generator:__init__:46 | PDF Generator initialized successfully
+2026-03-09 23:15:46 | INFO     | pdf_generator:generate_report:144 | Starting PDF report generation
+2026-03-09 23:15:46 | INFO     | pdf_generator:render_template:59 | Rendering template: report_template.html
+2026-03-09 23:15:46 | INFO     | pdf_generator:render_template:72 | Template rendered successfully. HTML length: 9426 characters
+2026-03-09 23:15:46 | INFO     | pdf_generator:html_to_pdf:92 | Converting HTML to PDF: reports\report_2026-03-09_23-15-46.pdf
+2026-03-09 23:15:47 | INFO     | pdf_generator:html_to_pdf:102 | PDF generated successfully: reports\report_2026-03-09_23-15-46.pdf
+2026-03-09 23:15:47 | INFO     | pdf_generator:generate_report:167 | PDF report generated successfully: reports\report_2026-03-09_23-15-46.pdf
+2026-03-09 23:15:47 | INFO     | main:generate_report:114 | Report generation completed successfully: reports\report_2026-03-09_23-15-46.pdf
+2026-03-09 23:15:47 | INFO     | main:main:205 | ============================================================
+2026-03-09 23:15:47 | INFO     | main:main:206 | Report generation completed successfully
+2026-03-09 23:15:47 | INFO     | main:main:207 | ============================================================
+2026-03-09 23:25:47 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:25:47 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:26:54 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:26:54 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:26:55 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:26:55 | INFO     | main:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:26:55 | INFO     | test_design:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:26:55 | INFO     | main:read_dialog_from_file:34 | Reading dialog from file: example_design_dialog.txt
+2026-03-09 23:26:55 | INFO     | main:read_dialog_from_file:40 | File read successfully. Length: 1402 characters
+2026-03-09 23:26:55 | INFO     | main:generate_design_report:138 | ============================================================
+2026-03-09 23:26:55 | INFO     | main:generate_design_report:139 | Starting DESIGN report generation process
+2026-03-09 23:26:55 | INFO     | main:generate_design_report:140 | ============================================================
+2026-03-09 23:26:55 | INFO     | main:generate_design_report:145 | Step 1: Analyzing design request with AI
+2026-03-09 23:26:55 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 23:26:55 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 23:26:56 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 23:26:56 | INFO     | ai_processor:analyze_design_request:351 | Starting design request analysis with provider: openai
+2026-03-09 23:26:56 | INFO     | ai_processor:_analyze_design_with_openai:420 | Processing design dialog with OpenAI
+2026-03-09 23:27:13 | INFO     | ai_processor:_analyze_design_with_openai:437 | Received response from OpenAI for design analysis
+2026-03-09 23:27:13 | INFO     | ai_processor:_analyze_design_with_openai:441 | Successfully parsed design analysis response
+2026-03-09 23:27:13 | INFO     | main:generate_design_report:150 | AI design analysis completed successfully
+2026-03-09 23:27:13 | INFO     | main:generate_design_report:163 | Step 2: Generating design image with DALL-E
+2026-03-09 23:27:13 | INFO     | ai_processor:generate_design_image:462 | Generating design image with DALL-E, size: 1024x1024, quality: standard
+2026-03-09 23:27:31 | INFO     | ai_processor:generate_design_image:481 | Successfully generated image: https://oaidalleapiprodscus.blob.core.windows.net/...
+2026-03-09 23:27:31 | INFO     | main:generate_design_report:166 | Design image generated: https://oaidalleapiprodscus.blob.core.windows.net/...
+2026-03-09 23:27:31 | INFO     | main:generate_design_report:176 | Step 3: Generating PDF report with design
+2026-03-09 23:27:31 | INFO     | pdf_generator:__init__:31 | Initializing PDF Generator
+2026-03-09 23:27:31 | INFO     | pdf_generator:__init__:48 | PDF Generator initialized successfully
+2026-03-09 23:27:31 | INFO     | pdf_generator:generate_report:217 | Starting PDF report generation
+2026-03-09 23:27:31 | INFO     | pdf_generator:generate_report:221 | Processing design image for report
+2026-03-09 23:27:31 | INFO     | pdf_generator:download_image:61 | Downloading image from URL: https://oaidalleapiprodscus.blob.core.windows.net/...
+2026-03-09 23:27:35 | INFO     | pdf_generator:download_image:71 | Image downloaded successfully: reports\images\design_2026-03-09_23-27-31.png (943.14 KB)
+2026-03-09 23:27:35 | INFO     | pdf_generator:generate_report:238 | Design image processed and embedded
+2026-03-09 23:27:35 | INFO     | pdf_generator:render_template:130 | Rendering template: design_report_template.html
+2026-03-09 23:27:35 | INFO     | pdf_generator:render_template:143 | Template rendered successfully. HTML length: 1300259 characters
+2026-03-09 23:27:35 | INFO     | pdf_generator:html_to_pdf:163 | Converting HTML to PDF: reports\design_report_2026-03-09_23-27-35.pdf
+2026-03-09 23:27:37 | INFO     | pdf_generator:html_to_pdf:173 | PDF generated successfully: reports\design_report_2026-03-09_23-27-35.pdf
+2026-03-09 23:27:37 | INFO     | pdf_generator:generate_report:262 | PDF report generated successfully: reports\design_report_2026-03-09_23-27-35.pdf
+2026-03-09 23:27:37 | INFO     | main:generate_design_report:186 | Design report generation completed successfully: reports\design_report_2026-03-09_23-27-35.pdf
+2026-03-09 23:31:21 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:31:21 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:31:22 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:31:22 | INFO     | main:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:31:22 | INFO     | main:main:198 | ============================================================
+2026-03-09 23:31:22 | INFO     | main:main:199 | AI Client Report Generator started
+2026-03-09 23:31:22 | INFO     | main:main:200 | ============================================================
+2026-03-09 23:31:29 | INFO     | main:main:225 | User selected report type: 2
+2026-03-09 23:31:36 | INFO     | main:main:239 | User selected input option: 3
+2026-03-09 23:31:36 | INFO     | main:main:276 | Using design test example dialog
+2026-03-09 23:31:36 | INFO     | main:read_dialog_from_file:34 | Reading dialog from file: example_design_dialog.txt
+2026-03-09 23:31:36 | INFO     | main:read_dialog_from_file:40 | File read successfully. Length: 1402 characters
+2026-03-09 23:31:36 | INFO     | main:generate_design_report:138 | ============================================================
+2026-03-09 23:31:36 | INFO     | main:generate_design_report:139 | Starting DESIGN report generation process
+2026-03-09 23:31:36 | INFO     | main:generate_design_report:140 | ============================================================
+2026-03-09 23:31:36 | INFO     | main:generate_design_report:145 | Step 1: Analyzing design request with AI
+2026-03-09 23:31:36 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 23:31:37 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 23:31:38 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 23:31:38 | INFO     | ai_processor:analyze_design_request:351 | Starting design request analysis with provider: openai
+2026-03-09 23:31:38 | INFO     | ai_processor:_analyze_design_with_openai:420 | Processing design dialog with OpenAI
+2026-03-09 23:32:08 | INFO     | ai_processor:_analyze_design_with_openai:437 | Received response from OpenAI for design analysis
+2026-03-09 23:32:08 | INFO     | ai_processor:_analyze_design_with_openai:441 | Successfully parsed design analysis response
+2026-03-09 23:32:08 | INFO     | main:generate_design_report:150 | AI design analysis completed successfully
+2026-03-09 23:32:08 | INFO     | main:generate_design_report:163 | Step 2: Generating design image with DALL-E
+2026-03-09 23:32:08 | INFO     | ai_processor:generate_design_image:462 | Generating design image with DALL-E, size: 1024x1024, quality: standard
+2026-03-09 23:32:30 | INFO     | ai_processor:generate_design_image:481 | Successfully generated image: https://oaidalleapiprodscus.blob.core.windows.net/...
+2026-03-09 23:32:30 | INFO     | main:generate_design_report:166 | Design image generated: https://oaidalleapiprodscus.blob.core.windows.net/...
+2026-03-09 23:32:30 | INFO     | main:generate_design_report:176 | Step 3: Generating PDF report with design
+2026-03-09 23:32:30 | INFO     | pdf_generator:__init__:31 | Initializing PDF Generator
+2026-03-09 23:32:30 | INFO     | pdf_generator:__init__:48 | PDF Generator initialized successfully
+2026-03-09 23:32:30 | INFO     | pdf_generator:generate_report:217 | Starting PDF report generation
+2026-03-09 23:32:30 | INFO     | pdf_generator:generate_report:221 | Processing design image for report
+2026-03-09 23:32:30 | INFO     | pdf_generator:download_image:61 | Downloading image from URL: https://oaidalleapiprodscus.blob.core.windows.net/...
+2026-03-09 23:32:33 | INFO     | pdf_generator:download_image:71 | Image downloaded successfully: reports\images\design_2026-03-09_23-32-30.png (1190.98 KB)
+2026-03-09 23:32:33 | INFO     | pdf_generator:generate_report:238 | Design image processed and embedded
+2026-03-09 23:32:33 | INFO     | pdf_generator:render_template:130 | Rendering template: design_report_template.html
+2026-03-09 23:32:33 | INFO     | pdf_generator:render_template:143 | Template rendered successfully. HTML length: 1638913 characters
+2026-03-09 23:32:33 | INFO     | pdf_generator:html_to_pdf:163 | Converting HTML to PDF: reports\design_report_2026-03-09_23-32-33.pdf
+2026-03-09 23:32:35 | INFO     | pdf_generator:html_to_pdf:173 | PDF generated successfully: reports\design_report_2026-03-09_23-32-33.pdf
+2026-03-09 23:32:35 | INFO     | pdf_generator:generate_report:262 | PDF report generated successfully: reports\design_report_2026-03-09_23-32-33.pdf
+2026-03-09 23:32:35 | INFO     | main:generate_design_report:186 | Design report generation completed successfully: reports\design_report_2026-03-09_23-32-33.pdf
+2026-03-09 23:32:35 | INFO     | main:main:308 | ============================================================
+2026-03-09 23:32:35 | INFO     | main:main:309 | Report generation completed successfully
+2026-03-09 23:32:35 | INFO     | main:main:310 | ============================================================
+2026-03-09 23:40:53 | INFO     | ai_report:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:40:53 | INFO     | ai_processor:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:40:53 | INFO     | pdf_generator:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:40:53 | INFO     | main:setup_logger:82 | Logger initialized. Log file: logs\ai_report_2026-03-09.log
+2026-03-09 23:40:53 | INFO     | main:main:198 | ============================================================
+2026-03-09 23:40:53 | INFO     | main:main:199 | AI Client Report Generator started
+2026-03-09 23:40:53 | INFO     | main:main:200 | ============================================================
+2026-03-09 23:43:18 | INFO     | main:main:225 | User selected report type: 1
+2026-03-09 23:43:21 | INFO     | main:main:239 | User selected input option: 3
+2026-03-09 23:43:21 | INFO     | main:main:258 | Using standard test example dialog
+2026-03-09 23:43:21 | INFO     | main:read_dialog_from_file:34 | Reading dialog from file: example_dialog.txt
+2026-03-09 23:43:21 | INFO     | main:read_dialog_from_file:40 | File read successfully. Length: 1163 characters
+2026-03-09 23:43:21 | INFO     | main:generate_standard_report:86 | ============================================================
+2026-03-09 23:43:21 | INFO     | main:generate_standard_report:87 | Starting STANDARD report generation process
+2026-03-09 23:43:21 | INFO     | main:generate_standard_report:88 | ============================================================
+2026-03-09 23:43:21 | INFO     | main:generate_standard_report:93 | Step 1: Processing dialog with AI
+2026-03-09 23:43:21 | INFO     | ai_processor:__init__:31 | Initializing AI Processor with provider: openai
+2026-03-09 23:43:22 | INFO     | ai_processor:_init_openai:65 | Configuring OpenAI client with proxy: http://KWLPXF:****@45.146.183.181:8000
+2026-03-09 23:43:23 | INFO     | ai_processor:_init_openai:78 | OpenAI client initialized successfully. Model: gpt-4-turbo-preview
+2026-03-09 23:43:23 | INFO     | ai_processor:process_dialog:323 | Starting dialog processing with provider: openai
+2026-03-09 23:43:23 | INFO     | ai_processor:process_dialog_with_openai:223 | Processing dialog with OpenAI
+2026-03-09 23:43:46 | INFO     | ai_processor:process_dialog_with_openai:247 | Received response from OpenAI API
+2026-03-09 23:43:46 | INFO     | ai_processor:process_dialog_with_openai:252 | Dialog processed successfully with OpenAI
+2026-03-09 23:43:46 | INFO     | main:generate_standard_report:98 | AI analysis completed successfully
+2026-03-09 23:43:46 | INFO     | main:generate_standard_report:108 | Step 2: Generating PDF report
+2026-03-09 23:43:46 | INFO     | pdf_generator:__init__:31 | Initializing PDF Generator
+2026-03-09 23:43:46 | INFO     | pdf_generator:__init__:48 | PDF Generator initialized successfully
+2026-03-09 23:43:46 | INFO     | pdf_generator:generate_report:217 | Starting PDF report generation
+2026-03-09 23:43:46 | INFO     | pdf_generator:render_template:130 | Rendering template: report_template.html
+2026-03-09 23:43:46 | INFO     | pdf_generator:render_template:143 | Template rendered successfully. HTML length: 10235 characters
+2026-03-09 23:43:46 | INFO     | pdf_generator:html_to_pdf:163 | Converting HTML to PDF: reports\report_2026-03-09_23-43-46.pdf
+2026-03-09 23:43:46 | INFO     | pdf_generator:html_to_pdf:173 | PDF generated successfully: reports\report_2026-03-09_23-43-46.pdf
+2026-03-09 23:43:46 | INFO     | pdf_generator:generate_report:262 | PDF report generated successfully: reports\report_2026-03-09_23-43-46.pdf
+2026-03-09 23:43:46 | INFO     | main:generate_standard_report:117 | Report generation completed successfully: reports\report_2026-03-09_23-43-46.pdf
+2026-03-09 23:43:46 | INFO     | main:main:308 | ============================================================
+2026-03-09 23:43:46 | INFO     | main:main:309 | Report generation completed successfully
+2026-03-09 23:43:46 | INFO     | main:main:310 | ============================================================

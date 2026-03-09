@@ -1,0 +1,6 @@
+2026-03-09 23:09:42 | ERROR    | main:main:215 | Fatal error: EOF when reading a line
+Traceback (most recent call last):
+  File "C:\ZeroCode\Projects\AI_Report\main.py", line 153, in main
+    choice = input("\nВаш выбор (1/2/3): ").strip()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError: EOF when reading a line
